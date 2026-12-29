@@ -161,6 +161,6 @@ Weights are estimates and include supports.
 
 Based on the mechanical puppet designs by Christopher Nolan, Nathan Crowley, and the production team who originally brought TARS to life. Miniaturized CAD by Charlie Diaz, with additional modifications by the TARS-AI Community. This is a fan-made project based on the character TARS from the film *Interstellar*.
 
-Contains contributions by Charles-Olivier Dion (AtomikSpace). V3.1 changes by [Daft Ninja](https://github.com/DaftNinja).
+Contains original contributions by Charlie Diaz. V3.1 changes by [Daft Ninja](https://github.com/DaftNinja).
 
 CC BY-NC 4.0, non-commercial use only. See [ATTRIBUTION.md](../../ATTRIBUTION.md) and [DUAL-LICENSE.md](../../DUAL-LICENSE.md).
